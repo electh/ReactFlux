@@ -23,6 +23,7 @@ const ALLOWED_URI_SCHEMES = new Set([
   "itms",
   "magnet",
   "mailto",
+  "nano",
   "news",
   "nntp",
   "rtmp",
